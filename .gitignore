@@ -1,0 +1,31 @@
+# State files — contain passwords, resource IDs, secrets
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Terraform working directory — provider binaries (large files)
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# SSH private keys — NEVER push these
+*.pem
+app-servers-key
+app-servers-key.pub
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# macOS
+.DS_Store
